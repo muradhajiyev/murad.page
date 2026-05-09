@@ -174,6 +174,12 @@
       gap: 8px;
     }
 
+    .side-note {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
     footer {
       border-top: 1px solid var(--rule);
       padding-top: 18px;
@@ -194,7 +200,7 @@
         padding: 20px 0 24px;
         display: grid;
         grid-template-columns: minmax(300px, 0.9fr) minmax(0, 1.25fr);
-        grid-template-rows: auto auto minmax(0, 1fr) auto;
+        grid-template-rows: auto auto auto minmax(0, 1fr) auto;
         column-gap: 56px;
         align-content: stretch;
       }
@@ -231,12 +237,23 @@
 
       #contact {
         grid-column: 1;
+        grid-row: 4;
+        align-self: start;
+      }
+
+      #education {
+        grid-column: 1;
         grid-row: 3;
         align-self: start;
       }
 
       nav {
         margin-bottom: 36px;
+        justify-content: flex-start;
+      }
+
+      .nav-links {
+        display: none;
       }
 
       h1 {
@@ -298,12 +315,19 @@
 
       nav {
         margin-bottom: 40px;
-        flex-direction: column;
-        align-items: flex-start;
+        align-items: center;
+        gap: 10px;
+        font-size: 0.88rem;
+      }
+
+      .site-name {
+        flex-shrink: 0;
       }
 
       .nav-links {
-        gap: 14px;
+        flex-wrap: nowrap;
+        gap: 10px;
+        font-size: 0.84rem;
       }
     }
   </style>
@@ -382,7 +406,11 @@
           LangChain, LLM application development, prompt engineering, AI-assisted delivery, and
           agentic workflows that help teams move faster without lowering engineering standards.
         </p>
-        <p>Education: Double master&rsquo;s degree in Computer Science.</p>
+      </section>
+
+      <section id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <p class="side-note">Double master&rsquo;s degree in Computer Science.</p>
       </section>
 
       <section id="contact" aria-labelledby="contact-title">
