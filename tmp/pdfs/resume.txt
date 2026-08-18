@@ -1,0 +1,120 @@
+                                           MURAD HAJIYEV
+                                               Tampa, Florida
+         (641) 819-8238• murad.page • hajiyev.murad1@gmail.com • www.linkedin.com/in/muradhajiyev
+
+                                       Backend, Platform & AI Engineer
+Senior Backend and Platform Engineer with 10+ years of experience designing distributed systems, cloud
+infrastructure, and high-throughput services. Built and operated a Tier-0 OCI datastore processing millions of
+requests per second. Experienced in Java, Go, Kubernetes, distributed data platforms, system architecture, and
+technical leadership.
+                                            TECHNICAL SKILLS
+Languages: Java 17+, Go, Python, SQL; additional experience with PHP and C#
+Frontend: React, Angular, JavaScript, HTML, CSS​
+Backend: Spring Boot, Dropwizard, Go net/http, Gin, gRPC, Protocol Buffers, goroutines, distributed systems​
+Cloud & Infrastructure: OCI, AWS, Kubernetes, Docker, Terraform, Ansible, Jenkins​
+Data & Messaging: Oracle, PostgreSQL, MySQL, Kafka, RabbitMQ, Redis​
+Observability & Testing: Prometheus, Grafana, ELK, JUnit 5, TDD​
+                                     PROFESSIONAL EXPERIENCE
+ORACLE – Austin, Texas
+Senior Member of Technical Staff (Senior Software Engineer) | Jan 2021 – Apr 2026
+
+Built and operated a Tier-0 distributed NoSQL platform supporting OCI control-plane services, processing millions
+of requests per second with high availability and low latency.
+
+   ●​ Owned the end-to-end design and implementation of distributed datastore enhancements during the final
+      three years of tenure, from architectural review and delivery through production operation.
+   ●​ Automated infrastructure and application deployment for the team’s services as part of OCI’s automated
+      region-build program, helping replace a months-long, manually coordinated process with repeatable
+      deployments triggered by region-readiness signals.
+   ●​ Significantly reduced region-build engineering effort and deployment failures by automating previously
+      manual infrastructure provisioning, application deployment, and validation activities.
+   ●​ Implemented sharding capabilities that distributed high-volume customer data across multiple partitions,
+      addressing single-table performance bottlenecks and improving scalability and latency for data-intensive
+      tenants.
+   ●​ Designed and implemented cost-based throttling to account for the actual resource consumption of
+      requests - primarily payload size instead of treating every request equally.
+   ●​ Introduced per-tenant usage budgets and rolling-window enforcement, reducing system misuse, production
+      incidents, recurring operational problems, and on-call burden.
+   ●​ Authored technical design documents and operational runbooks, drove architectural reviews, participated
+      extensively in on-call rotations and root-cause investigations, and collaborated with distributed teams
+      across countries and time zones.
+   ●​ Interviewed engineering candidates and onboarded new team members while contributing to design
+      reviews, code reviews, and operational knowledge sharing.
+
+Technologies: Java 17+, Go, Python, Spring Boot, Kubernetes, Terraform, Ansible, Oracle Database/PL/SQL,
+Docker, Oracle Cloud Infrastructure (OCI)
+
+KFORCE – Ford Motor Company (Contract) – Tampa, Florida
+Java Software Engineer | Oct 2020 – Dec 2020
+
+Contributed to cloud-based telemetry and testing capabilities supporting Ford’s autonomous-vehicle and
+Transportation-as-a-Service initiatives.
+
+   ●​ Developed production-quality Java and Spring Boot components for ingesting, processing, and distributing
+      autonomous-vehicle performance metrics across AWS-based services.
+   ●​ Enhanced the automated testing platform used to validate system behavior and evaluate the performance
+      and reliability of transportation software.
+
+                                                    Resume
+   ●​ Integrated event-driven services using AWS Lambda, SQS, and SNS to route telemetry data and
+      operational metrics between distributed components.
+   ●​ Collaborated with autonomous-vehicle engineering teams to investigate performance results, support
+      testing workflows, and deliver improvements through containerized CI/CD pipelines.
+
+Technologies: Java, Go, Spring Boot, AWS Lambda, Amazon SQS, Amazon SNS, React, JavaScript, Docker,
+Kubernetes, Jenkins, Git
+
+CERTOCLAV STERILIZER GMBH – Linz, Austria
+Research and Development Team Lead | May 2019 – Nov 2019
+
+Led the modernization of CertoClav’s cloud-connected laboratory device platform, covering device integration,
+mobile applications, backend services, and administrative tools.
+
+   ●​ Designed the architecture for a new generation of laboratory device software, integrating
+      Android-connected devices with Spring Boot cloud services and a web-based administration portal.
+   ●​ Decomposed the platform into modular workstreams and coordinated development across backend,
+      mobile, web, and device-integration responsibilities.
+   ●​ Established and conducted the engineering interview process, hired new team members, and supported
+      the early growth and organization of the development team.
+   ●​ Directed sprint planning, technical discussions, code reviews, and engineering standards to maintain
+      quality across the software development lifecycle.
+   ●​ Spearheaded development of a reusable CertoClav integration library for current and future laboratory
+      device applications.
+
+Technologies: Java, Spring Boot, Angular, Android, C#, Xamarin, Electron, JavaScript, AWS, Jenkins, Git
+
+ATL TECH – Baku, Azerbaijan
+Senior Software Engineer | Jan 2016 – May 2019
+
+Progressed from intern to Senior Software Engineer while contributing to the architecture and delivery of
+cloud-based communications, contact-center, and CRM platforms.
+
+   ●​ Designed and developed a cloud-based, multi-tenant contact-center platform adopted by more than 40
+      companies for managing daily customer communications.
+   ●​ Built a predictive-dialer and CRM solution used by 100+ agents, automating outbound calling, connecting
+      answered calls to available agents, and improving operational productivity for a major debt-collection
+      company.
+   ●​ Researched and implemented multithreaded Voice over IP (VoIP) capabilities using FreeSWITCH,
+      WebRTC, and SIP to support concurrent calls and browser-based communications.
+   ●​ Contributed to system architecture, technical design documents, backend services, web applications, and
+      production delivery across the complete software development lifecycle.
+   ●​ Led summer internship programs and mentored more than 50 interns through technical instruction, project
+      guidance, code reviews, and career development.
+   ●​ Supported the evolution of distributed services using Spring Boot, service discovery, load balancing,
+      PostgreSQL, Redis, and AWS infrastructure.
+
+Technologies: Java, Spring Boot, PHP, Laravel, FreeSWITCH, WebRTC, SIP.js, Angular, PostgreSQL, Redis, AWS,
+Netflix Eureka, Python, Maven, Apache, Git, Jira, Android, iOS
+
+
+                                                  EDUCATION
+
+M.S. in Computer Science, Maharishi International University — Iowa, USA | 2022​
+GPA: 4.0 | Outstanding Student Award
+
+M.S. in Computer Science, Baku State University — Baku, Azerbaijan​
+B.S. in Computer Science, Baku State University — Baku, Azerbaijan
+
+
+                                                    Resume
+

@@ -154,6 +154,16 @@
       font-size: 0.96rem;
     }
 
+    .role-summary {
+      margin: 0 0 10px;
+    }
+
+    .role-tech {
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
     ul {
       margin: 0;
       padding-left: 20px;
@@ -359,39 +369,65 @@
         <h2 id="experience-title">Selected experience</h2>
 
         <article class="role">
-          <p class="role-heading">Oracle America &middot; Senior Member of Technical Staff</p>
-          <p class="role-meta">Remote &middot; 01/2021 - 04/2026</p>
+          <p class="role-heading">Oracle &middot; Senior Member of Technical Staff (Senior Software Engineer)</p>
+          <p class="role-meta">Austin, Texas &middot; Jan 2021 - Apr 2026</p>
+          <p class="role-summary">
+            Built and operated a Tier-0 distributed NoSQL datastore for OCI control-plane services,
+            sustaining millions of requests per second with high availability and low latency.
+          </p>
           <ul>
-            <li>Worked on large-scale distributed datastore systems supporting Oracle Cloud Infrastructure services.</li>
-            <li>Contributed to region build automation, sharding, and cost-based throttling for a high-impact cloud platform.</li>
+            <li>Owned datastore enhancements end to end, from architecture and implementation through rollout and production operations.</li>
+            <li>Automated infrastructure provisioning, application deployment, and validation for OCI&rsquo;s region-build program, replacing a months-long manually coordinated process with repeatable deployments.</li>
+            <li>Implemented data sharding to remove single-table bottlenecks and improve scalability and latency for high-volume tenants.</li>
+            <li>Designed cost-based throttling and per-tenant usage budgets, reducing misuse, recurring production issues, and on-call load.</li>
           </ul>
+          <p class="role-tech"><strong>Technologies:</strong> Java, Go, Python, Spring Boot, Kubernetes, Terraform, Ansible, Oracle Database, Docker, OCI</p>
         </article>
 
         <article class="role">
-          <p class="role-heading">Kforce (Client: Ford Motor Company) &middot; Java Developer</p>
-          <p class="role-meta">Tampa, Florida &middot; 10/2020 - 12/2020</p>
+          <p class="role-heading">Kforce (Ford Motor Company contract) &middot; Java Software Engineer</p>
+          <p class="role-meta">Tampa, Florida &middot; Oct 2020 - Dec 2020</p>
+          <p class="role-summary">
+            Developed cloud-based telemetry and automated-testing capabilities for Ford&rsquo;s
+            autonomous-vehicle and Transportation-as-a-Service initiatives.
+          </p>
           <ul>
-            <li>Supported transportation-as-a-service solutions with production Java and Spring Boot development.</li>
-            <li>Worked on performance evaluation, test platform improvements, and collaboration with autonomous vehicle software teams.</li>
+            <li>Built Java and Spring Boot services that ingested, processed, and distributed autonomous-vehicle performance metrics across AWS-based systems.</li>
+            <li>Enhanced an automated testing platform used to validate system behavior and assess transportation-software performance and reliability.</li>
+            <li>Connected event-driven services with AWS Lambda, SQS, and SNS, delivering updates through containerized CI/CD pipelines.</li>
           </ul>
+          <p class="role-tech"><strong>Technologies:</strong> Java, Go, Spring Boot, AWS Lambda, SQS, SNS, React, Docker, Kubernetes, Jenkins</p>
         </article>
 
         <article class="role">
-          <p class="role-heading">CertoClav Sterilizer GmbH &middot; Team Leader, R&amp;D Innovation Center</p>
-          <p class="role-meta">Linz, Austria &middot; 05/2019 - 10/2019</p>
+          <p class="role-heading">CertoClav Sterilizer GmbH &middot; Research and Development Team Lead</p>
+          <p class="role-meta">Linz, Austria &middot; May 2019 - Nov 2019</p>
+          <p class="role-summary">
+            Led the modernization of CertoClav&rsquo;s cloud-connected laboratory-device platform
+            across device integration, mobile apps, backend services, and administration tools.
+          </p>
           <ul>
-            <li>Led architecture and design for laboratory device software spanning web, mobile, and device-facing systems.</li>
-            <li>Drove code review, pre-sprint planning, and team growth through hiring and technical leadership.</li>
+            <li>Architected a new generation of device software connecting Android-based laboratory equipment to Spring Boot services and a web administration portal.</li>
+            <li>Coordinated backend, mobile, web, and device-integration workstreams while leading sprint planning, technical design, and code reviews.</li>
+            <li>Established the engineering interview process, hired developers, and directed development of a reusable device-integration library.</li>
           </ul>
+          <p class="role-tech"><strong>Technologies:</strong> Java, Spring Boot, Angular, Android, C#, Xamarin, Electron, JavaScript, AWS, Jenkins</p>
         </article>
 
         <article class="role">
           <p class="role-heading">ATL TECH &middot; Senior Software Engineer</p>
-          <p class="role-meta">Baku, Azerbaijan &middot; 01/2016 - 05/2019</p>
+          <p class="role-meta">Baku, Azerbaijan &middot; Jan 2016 - May 2019</p>
+          <p class="role-summary">
+            Advanced from intern to Senior Software Engineer while delivering cloud communications,
+            contact-center, and CRM products from architecture through production.
+          </p>
           <ul>
-            <li>Built a multi-tenant call center platform used by more than 40 companies for daily operations.</li>
-            <li>Created a CRM platform with predictive dialer functionality used by 100+ agents in a large debt collection environment.</li>
+            <li>Designed and delivered a multi-tenant cloud contact-center platform adopted by 40+ companies for daily customer communications.</li>
+            <li>Built a predictive dialer and CRM used by 100+ agents, automating outbound calls and routing answered calls to available agents.</li>
+            <li>Developed multithreaded VoIP capabilities with FreeSWITCH, WebRTC, and SIP for concurrent calls and browser-based communications.</li>
+            <li>Led internship programs and mentored 50+ interns through technical instruction, project guidance, and code reviews.</li>
           </ul>
+          <p class="role-tech"><strong>Technologies:</strong> Java, Spring Boot, PHP, Laravel, FreeSWITCH, WebRTC, Angular, PostgreSQL, Redis, AWS</p>
         </article>
       </section>
 
@@ -423,7 +459,7 @@
     </main>
 
     <footer>
-      <span>murad.page &middot; Updated May 2026</span>
+      <span>murad.page &middot; Updated August 2026</span>
     </footer>
   </div>
 </body>
